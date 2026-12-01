@@ -128,8 +128,6 @@ Exit: every decision has a destination.
   were approved.
 - When the ruling did not skip the plan and there is no plan-mode tool
   (Codex), give it inline and wait for approval.
-- A plan rejection is a late input: fold it and resubmit; it does not reopen
-  the round.
 - Plan approval is go, including every launch the plan lists.
 
 Exit: the plan, carrying the audit line unless ruled out, is approved, or
