@@ -1,11 +1,11 @@
 ---
 name: gh-writeup
-description: User's conventions for a PR summary, issue draft, issue discussion, PR review reply, or PR review dumped into the worktree for them to paste into GitHub — file placement, length, structure, commit references, and the no-hard-wrap rule. Apply whenever asked to dump, write, or draft a PR summary, PR description, issue, issue discussion, reply to a PR review, or review of a PR, or to post a drafted review or PR summary.
+description: User's conventions for a PR summary (PR description), issue draft, issue discussion, PR review, or PR review reply written into the worktree for GitHub. Apply whenever asked to dump, write, draft, or post one.
 ---
 
 # GitHub write-ups
 
-The user creates the PR or issue, or posts the reply, themselves from this file. Do not call `gh` to create or post one, and do not commit the file. The exceptions are Posting in `pr-review.rules.md` and in `pr-summary.rules.md`.
+The user creates the PR or issue, or posts the reply, themselves from this file. Do not call `gh` to create or post one, and do not commit the file. The exceptions are Posting sections: one described below, one in `pr-review.rules.md`, and one in `pr-summary.rules.md`.
 
 Read the rules below, then `<name>.rules.md` beside this file, where `<name>.md` is the output file under Output. `issue-<N>-discussion.md` reads `issue-discussion.rules.md`.
 
@@ -31,6 +31,18 @@ Shared by issue draft and PR summary.
 
 - Repo template, when one exists: drop checklist and boilerplate sections, but keep every remaining section, even empty. Pick the fitting one when several exist. A YAML issue form: one `## <field label>` per non-boilerplate field.
 - When at most one umbrella section remains after that, count it as no template. A checklist alone, even under a heading, is the common case.
+
+## Posting
+
+Shared by issue draft and PR summary.
+
+On "post", or from `/pr-automerge`, the file becomes the body on GitHub, so the two never differ.
+
+- Rewrite the file first as the exact body:
+  - The sections Templates dropped are restored at their original places.
+  - Checklists have each item ticked by what the session did.
+- The sections Templates kept stay as it picked them.
+- Apply appropriate labels, following the repository's labeling conventions. Never create new labels.
 
 ## Point blocks
 
