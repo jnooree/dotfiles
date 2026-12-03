@@ -24,12 +24,15 @@ with a report; a later "automerge" starts over.
    fast-forward. Then push every other repo whose commits the PR summary
    will cite, autosquashing its fixups as in step 2.
 5. PR summary per `/gh-writeup`, then its Posting.
-6. `gh pr checks --watch --fail-fast` in the background. When it returns,
+6. Changelog, when the repo keeps one and the branch has no entry: own
+   `docs(changelog)` commit, push.
+7. `gh pr checks --watch --fail-fast` in the background. When it returns,
    list the checks again: a check named `Cursor Bugbot` means Bugbot is
    active, so watch once more until it finishes. Green is `success` for
    every check; Bugbot's `neutral` means findings or a PR too large to
    review. Anything else ends the sequence, and Bugbot findings are then a
    received review.
-7. Count the commits over the merge base: one is `gh pr merge --squash`,
-   more are `gh pr merge --merge`. Never `--delete-branch`; the branch is
-   the user's. The reply ends with the PR URL.
+8. Count the commits over the merge base, the changelog commit excluded:
+   one is `gh pr merge --squash`, more are `gh pr merge --merge`. Never
+   `--delete-branch`; the branch is the user's. The reply ends with the
+   PR URL.
