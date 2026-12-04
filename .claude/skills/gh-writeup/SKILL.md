@@ -44,6 +44,10 @@ On "post", or from `/pr-automerge`, the file becomes the body on GitHub, so the 
 - The sections Templates kept stay as it picked them.
 - Apply appropriate labels, following the repository's labeling conventions. Never create new labels.
 
+The following applies to all remote writes to GitHub, whenever explicitly requested:
+
+- All placeholders (e.g. issue or PR numbers) must be resolved before posting. If there are circular dependencies, edit them once the dependencies are available.
+
 ## Point blocks
 
 Shared by PR reply, PR review, and issue discussion.
