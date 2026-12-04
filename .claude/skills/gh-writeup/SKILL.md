@@ -39,6 +39,7 @@ Shared by issue draft and PR summary.
 On "post", or from `/pr-automerge`, the file becomes the body on GitHub, so the two never differ.
 
 - Rewrite the file first as the exact body:
+  - A title prefix the template sets, such as `[BUG]`, is restored.
   - The sections Templates dropped are restored at their original places.
   - Checklists have each item ticked by what the session did.
 - The sections Templates kept stay as it picked them.
