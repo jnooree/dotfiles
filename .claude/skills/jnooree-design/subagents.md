@@ -2,7 +2,7 @@
 
 - Record HEAD before launching a coder, so its diff is reviewable against it.
 - Coder model: always a fresh agent, not a fork. When the main agent runs on
-  Fable, `opus xhigh`; otherwise the parent model with default effort.
+  Fable, `opus high`; otherwise the parent model with default effort.
 - Reviewer, prover models: always a fresh agent, not a fork, on the parent
   model with default effort.
 - Ignore the coder's co-author trailer; it follows the coder's defaults.
