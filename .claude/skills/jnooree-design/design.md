@@ -26,7 +26,7 @@ built as machinery. In review, a break of any rule below is a blocker.
   instead of bookkeeping.
 - Comparable versions: the smaller diff. A rewrite needs a defect; a wording
   nit is not one. `/pstack:principle-laziness-protocol`.
-- No suppression in place of a fix; a justified one is its own chore commit.
+- No suppression in place of a fix; a justified one takes the narrowest scope.
 - Dead code this change touches: chore commit first,
   `/pstack:principle-subtract-before-you-add`. Other dead code: backlog.
 - A swept literal becomes a named constant.
