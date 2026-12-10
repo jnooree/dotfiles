@@ -17,6 +17,9 @@ paths:
 
 ## Idioms
 
+- A fallback from an optional argument is `x or y`. Use
+  `y if x is None else x` if a falsy value is a legitimate input or that
+  check is on a per-item hot path.
 - A counter that advances by a fixed step is `itertools.count(start, step)`,
   never a variable bumped with `+= step`.
 - Grouping values under a key is a `collections.defaultdict`, never

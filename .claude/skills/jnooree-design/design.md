@@ -20,8 +20,11 @@ built as machinery. In review, a break of any rule below is a blocker.
   real. `/pstack:principle-minimize-reader-load`,
   `/pstack:principle-model-the-domain`.
 - A guard, lock, or glue is the platform's mechanism, else none. Guard only
-  where failure would be silent, late, or destructive.
+  where failure would be silent, late, or destructive. A rare instance of a
+  class an open issue tracks is evidence on that issue, not a local guard.
   `/pstack:principle-boundary-discipline`, `/pstack:principle-fix-root-causes`.
+- A regression is a case main got right. If main failed through an
+  unrelated check or wrote garbage, it was already broken.
 - A read, cache, or table: stock defaults verbatim; re-derive a cheap value
   instead of bookkeeping.
 - Comparable versions: the smaller diff. A rewrite needs a defect; a wording
