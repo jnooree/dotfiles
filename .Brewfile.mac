@@ -203,8 +203,6 @@ brew "zoxide"
 brew "zsh"
 # Transfer files from and to an Android smartphone
 cask "android-file-transfer"
-# Tool to flash OS images to SD cards & USB drives
-cask "balenaetcher"
 # Display management tool
 cask "betterdisplay"
 # Utility to create and modify archives
@@ -219,6 +217,8 @@ cask "coconutbattery"
 cask "codex"
 # App to build and share containerised applications and microservices
 cask "docker-desktop"
+# Tool to flash OS images to SD cards & USB drives
+cask "etcher"
 # UI toolkit for building applications for mobile, web and desktop
 cask "flutter"
 # Download manager with a torrent client
