@@ -29,6 +29,8 @@ built as machinery. In review, a break of any rule below is a blocker.
   unrelated check or wrote garbage, it was already broken.
 - A read, cache, or table: stock defaults verbatim; re-derive a cheap value
   instead of bookkeeping.
+- One tool when one does the job; a widely adopted, maintained library is
+  welcome when it replaces code.
 - Comparable versions: the smaller diff. A rewrite needs a defect; a wording
   nit is not one. `/pstack:principle-laziness-protocol`.
 - No suppression in place of a fix; a justified one takes the narrowest scope.

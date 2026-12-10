@@ -70,6 +70,9 @@ or measurement. The list is its own section of the reply. Cover:
   the branch or predating it. Invoking the round is the go for the agents
   these launch.
 - Canonical behavior: how the stock tool or an established library does it.
+  A repo plan or migration doc is direction and defaults; when the
+  canonical way beats its default, recommend the canonical way and record
+  the drift.
 - Cost, measured when the shape has one: row counts, file counts, codegen,
   timing. Run it, never derive it.
 - The hint: confirmed or refuted, with the evidence.
@@ -117,7 +120,9 @@ on its own request. The sketch returns to Step 3 for its ruling.
 - Audit line: the plan ends with `**Audit**: fresh reviewer on the diff
   against <HEAD before the first code pass>`. The sha is captured in the
   first plan and copied verbatim into every rerun plan. Omit the line only
-  when the user ruled out the audit during the round.
+  when the user ruled out the audit during the round. When the user defers
+  the audit behind a task such as a measurement or their own review, it
+  launches only when the user requests it.
 
 Exit: every decision has a destination.
 
@@ -136,15 +141,15 @@ given inline when skipped, and its commits are in the tree.
 ## 8. Audit, after code
 
 - One reply: the postmortem, then the audit report when the plan carries
-  the audit line.
+  the audit line and the audit is not deferred.
 - Audit report: "want a review" against the sha the line names, done by a
   blind, fresh subagent. Never brief the round's reasoning, rejected
   alternatives, or your own findings.
 - A ruling that changes code reruns Steps 7 and 8, until a pass changes
   no code.
 - A sequencing ruling by the user (plan skipped, coder count, audit ruled
-  out) holds for every rerun in the round until the user changes it.
-  A no-coder the plan chose by brief length is re-decided per plan.
+  out, audit deferred) holds for every rerun in the round until the user
+  changes it. A no-coder the plan chose by brief length is re-decided per plan.
 
 Exit: an audit pass changes no code and the user accepts the report. In
 design mode, when not on the base branch, write `pr-summary.md` per

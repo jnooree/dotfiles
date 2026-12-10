@@ -34,3 +34,5 @@ paths:
 ## Tests
 
 - Format-only code, such as a QOL `__repr__`, gets no test.
+- A test that only proves configuration wiring, such as logging reaching
+  stderr, is ceremonial and is not written.

@@ -3,6 +3,8 @@
 - I use zsh interactively. Scripts are bash.
 - My zsh aliases `tar` with `--exclude` options, so bundled flags fail: write
   `tar -czf`. Use `command tar` when the excluded paths must be archived.
+- A stacked PR is GitHub's native stacked PR, which the `gh stack` command
+  supports.
 - US spelling everywhere: code, docs, commits, replies.
 - No remote write (issue, PR, etc.) unless specifically requested.
 - When blocked by a missing tool, package, or permission, stop and say what
