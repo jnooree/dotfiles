@@ -15,14 +15,14 @@ built as machinery. In review, a break of any rule below is a blocker.
   documented unstable, or was settled.
 - Alike sites: one owner per meaning, not per shape. Shared syntax stays
   inline. `/pstack:principle-foundational-thinking`.
-- A helper, wrapper, field, or variable needs a second real consumer or own
-  state, else inline. A consumer the user names or the plan schedules is
+- A unit (helper, wrapper, field, or variable) needs a second real consumer or
+  own state, else inline. A consumer the user names or the plan schedules is
   real. `/pstack:principle-minimize-reader-load`,
   `/pstack:principle-model-the-domain`.
-  - A helper with one caller in the same file is inlined first. It is extracted
-    back as a private helper only when that hurts readability.
-  - A helper serving more than one module is a public function in a module
-    named for what it is.
+  - A unit with one consumer is inlined first. It is extracted back as a local
+    or private unit only when that hurts readability.
+  - A unit serving more than one module is public, in a module named for what
+    it is.
 - A guard, lock, or glue is the platform's mechanism, else none. Guard only
   where failure would be silent, late, or destructive. A rare instance of a
   class an open issue tracks is evidence on that issue, not a local guard.
