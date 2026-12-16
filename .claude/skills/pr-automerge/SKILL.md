@@ -23,7 +23,9 @@ with a report; a later "automerge" starts over.
    `--force-with-lease --force-if-includes` when the push is not a
    fast-forward. Then push every other repo whose commits the PR summary
    will cite, autosquashing its fixups as in step 2.
-5. PR summary per `/gh-writeup`, then its Posting.
+5. PR summary per `/gh-writeup`, then its Posting, with the PR ready for
+   review from the start: `gh pr create` without `--draft` and no watch
+   there, `gh pr ready` on an existing draft. Step 7 waits for CI.
 6. Changelog, when the repo keeps one and the branch has no entry: own
    `docs(changelog)` commit, push.
 7. `gh pr checks --watch --fail-fast` in the background. When it returns,
