@@ -29,5 +29,3 @@
   `git show main:<file>`, never by regenerating them, so the diff against
   main shows only the decisions that changed.
 - A merge or revert commit keeps git's default message.
-- An issue draft starts with a search of the open issues. A duplicate becomes
-  a comment on the existing one.

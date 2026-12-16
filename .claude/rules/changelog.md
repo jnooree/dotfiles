@@ -6,7 +6,6 @@ paths:
 
 # Changelog
 
-- Changelog only when asked.
 - Unless repo rules say otherwise, an entry:
   - follows Keep a Changelog
   - is a Debian-style short heads-up pointer for users
