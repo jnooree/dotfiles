@@ -31,7 +31,10 @@ if ! git -C "$cwd" rev-parse --is-inside-work-tree &>/dev/null; then
 	exit 0
 fi
 
-dirty=$(git -C "$cwd" status --porcelain)
+dirty=$(
+	git -C "$cwd" status --porcelain -- \
+		':(top,exclude)issue*.md' ':(top,exclude)pr-*.md'
+)
 if [[ -z $dirty ]]; then
 	exit 0
 fi
