@@ -33,5 +33,5 @@ Editing a posted PR body:
 
 Extends the Posting rules from `SKILL.md`.
 
-- No PR for the branch: `gh pr create --draft` against the base branch, line 1 as the title, line 3 on as the body. Then `gh pr checks --watch --fail-fast` in the background. CI green is every check `success` or `skipped`: `gh pr ready`. Anything else leaves the draft and ends with a report of the failed checks.
+- No PR for the branch: `gh pr create --draft` against the base branch, line 1 as the title, line 3 on as the body. Then `gh pr checks --watch --fail-fast` in the background. CI green is every check `success` or `skipped`: `gh pr ready`. Anything else ends with a report of the failed checks.
 - An existing PR: edit per Editing a posted PR body above, then `gh pr edit --body-file`. A draft stays a draft.

@@ -36,7 +36,7 @@ Shared by issue draft and PR summary.
 
 Shared by issue draft and PR summary.
 
-On "post", or from `/pr-automerge`, the file becomes the body on GitHub, so the two never differ.
+On "post", or from `/pr-automerge`, the file becomes the body on GitHub, so the two match at that moment. A post covers one request: a later revision of the file stays local until the user says "post" again.
 
 - Rewrite the file first as the exact body:
   - A title prefix the template sets, such as `[BUG]`, is restored.
