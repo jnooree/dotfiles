@@ -6,3 +6,5 @@
 - Every number and choice names its source. An unmeasured number is never
   reported as a measurement.
 - A bug fix reproduces before and after.
+- A hand edit to a generated config is cross-checked: run the tool's updater
+  on a scratch copy, diff, and report any deviation beyond the expected.

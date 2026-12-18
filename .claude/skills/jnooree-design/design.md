@@ -39,4 +39,7 @@ built as machinery. In review, a break of any rule below is a blocker.
 - No suppression in place of a fix; a justified one takes the narrowest scope.
 - Dead code this change touches: chore commit first,
   `/pstack:principle-subtract-before-you-add`. Other dead code: backlog.
+  - An API this change breaks is kept only when it has genuine utility,
+    plausible future consumers included, and the new structure recovers its
+    behavior exactly and cheaply.
 - A swept literal becomes a named constant.

@@ -35,4 +35,5 @@ Verb cues (none = no code):
 - "wip review" on the user's own edit is a conditional go: review for real
   (gates and diff first, a suspected bug confirmed by running it), then
   finish it, tests included, naming what was missing. Unsound is reported,
-  not finished.
+  not finished. A re-review reports only new findings and a one-line
+  verified-OK list. Settled points are not re-explained.
