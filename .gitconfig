@@ -39,9 +39,6 @@
 	autoStash = true
 	rebaseMerges = true
 	missingCommitsCheck = warn
-[rerere]
-	enabled = true
-	autoupdate = true
 [stash]
 	showIncludeUntracked = true
 
