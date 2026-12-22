@@ -2,7 +2,8 @@
 name: pr-automerge
 description: >-
   User's ship sequence for a finished branch: verify, autosquash-rebase,
-  verify again, push, post the PR summary, wait for CI and Bugbot, merge.
+  verify again, push, post the PR summary, wait for CI and Bugbot, merge,
+  clean up.
   Only for /pr-automerge or the literal word "automerge".
 disable-model-invocation: true
 ---
@@ -36,5 +37,11 @@ with a report; a later "automerge" starts over.
    received review.
 8. Count the commits over the merge base, the changelog commit excluded:
    one is `gh pr merge --squash`, more are `gh pr merge --merge`. Never
-   `--delete-branch`; the branch is the user's. The reply ends with the
-   PR URL.
+   `--delete-branch`; the remote branch is the user's.
+9. Local cleanup, once the PR is merged:
+   - Delete the untracked files the session wrote, `pr-summary.md`
+     included.
+   - In the main worktree: switch to the base branch, sync with remote,
+     then `git branch -d` the merged branch (a squash merge needs `-D`).
+
+The reply ends with the PR URL.

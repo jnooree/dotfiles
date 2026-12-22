@@ -14,3 +14,9 @@ Cross-references between draft issues use `#<index-slug>` placeholders until the
 No repo template, or the user asks for the "personal template": `## Problem`, then `## Proposal`, a fenced example and bulleted rules, then `## Validation`, bullets on how the change is proven.
 
 Citing a comment or review point: a quote reply per `SKILL.md`.
+
+## Posting
+
+Extends the Posting rules from `SKILL.md`.
+
+- Delete the local draft once the post is verified.

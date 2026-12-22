@@ -5,7 +5,7 @@ description: User's conventions for a PR summary (PR description), issue draft, 
 
 # GitHub write-ups
 
-The user creates the PR or issue, or posts the reply, themselves from this file. Do not call `gh` to create or post one, and do not commit the file. The exceptions are Posting sections: one described below, one in `pr-review.rules.md`, and one in `pr-summary.rules.md`.
+The user creates the PR or issue, or posts the reply, themselves from this file. Do not call `gh` to create or post one, and do not commit the file. The exceptions are Posting sections: one described below, and one each in `issue.rules.md`, `pr-review.rules.md`, and `pr-summary.rules.md`.
 
 Read the rules below, then `<name>.rules.md` beside this file, where `<name>.md` is the output file under Output. `issue-<N>-discussion.md` reads `issue-discussion.rules.md`.
 
