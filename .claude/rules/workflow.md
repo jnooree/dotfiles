@@ -32,8 +32,9 @@ Verb cues (none = no code):
   has a pushed upstream and no base is named.
 - Mixed verdicts on a report ("1. fix. 2. skip. 3. why? discuss.") mean no
   code yet: answer 3, restate 1, wait for approval.
-- "wip review" on the user's own edit is a conditional go: review for real
-  (gates and diff first, a suspected bug confirmed by running it), then
-  finish it, tests included, naming what was missing. Unsound is reported,
-  not finished. A re-review reports only new findings and a one-line
-  verified-OK list. Settled points are not re-explained.
+- "wip review" or "pair programming" on the user's own edit is a
+  conditional go: review for real (gates and diff first, a suspected bug
+  confirmed by running it), then finish it, tests included, naming what
+  was missing. Unsound is reported, not finished. A re-review reports only
+  new findings and a one-line verified-OK list. Settled points are not
+  re-explained.
