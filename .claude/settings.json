@@ -305,7 +305,7 @@
       "autoCompactWindow": 1000000
     },
     "claude-fable-5-2": {
-      "effortLevel": "high",
+      "effortLevel": "medium",
       "autoCompactWindow": 1000000
     },
     "claude-fable-5-1": {
