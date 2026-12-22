@@ -48,6 +48,9 @@ On "post", or from `/pr-automerge`, the file becomes the body on GitHub, so the 
 The following applies to all remote writes to GitHub, whenever explicitly requested:
 
 - All placeholders (e.g. issue or PR numbers) must be resolved before posting. If there are circular dependencies, edit them once the dependencies are available.
+- Editing anything already posted (a PR or issue body, a comment, a review):
+  - Sync the local file from GitHub first. The user occasionally edits online, and the posted one is the authoritative version.
+  - Minimize diff. Change only what the request covers; everything else carries over verbatim.
 
 ## Point blocks
 

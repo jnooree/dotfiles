@@ -21,13 +21,10 @@ Design change: these sections, in this order, only those that carry content. Bul
 - `### Breaking changes`
 - `## Deferred`
 
-Editing a posted PR body:
+Editing a posted PR body follows the editing rule under Posting in `SKILL.md`, in one of two modes:
 
-- Sync with the current PR body first from GitHub. The user occasionally edits the PR online, and the posted one is the authoritative version.
-- Minimize diff. Change only what the request covers; everything else carries over verbatim.
-- Two modes:
-  - "rewrite" mode, the default while the PR is a draft with no reviews, else on request: write the body fresh, carrying over whatever in the posted one still holds.
-  - "redline" mode, the default otherwise: keep the previous content, wrap stale text in `~~`, and add the correction after **EDIT**:.
+- "rewrite" mode, the default while the PR is a draft with no reviews, else on request: write the body fresh, carrying over whatever in the posted one still holds.
+- "redline" mode, the default otherwise: keep the previous content, wrap stale text in `~~`, and add the correction after **EDIT**:.
 
 ## Posting
 
