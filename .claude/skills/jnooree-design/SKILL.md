@@ -93,6 +93,10 @@ Exit: the hint has a verdict and every new symbol has a prior-art line.
   with evidence, then re-ask.
 - Pushback against a ruling needs a repro or prior art. The user's pushback
   asks for facts.
+- A small decision that a precedent or one of the user's earlier rulings
+  already settles is ruled by you, not asked. It keeps its D number and
+  names the precedent or ruling it rests on. Only the decisions nothing
+  settles go to the user as questions.
 
 Exit: no decision open.
 
@@ -128,15 +132,16 @@ Exit: every decision has a destination.
 
 ## 7. Plan and code
 
-- The ruling on the last open decision is the go for plan mode. If plan is
-  skipped by the ruling, give the plan inline once and continue as if it
-  were approved.
-- When the ruling did not skip the plan and there is no plan-mode tool
-  (Codex), give it inline and wait for approval.
+- First plan, or the user requested plan mode: the ruling on the last open
+  decision is the go for plan mode. When the ruling did not skip the plan
+  and there is no plan-mode tool (Codex), give it inline and wait for
+  approval.
+- A rerun from Step 8 without that request, or the plan is skipped by the
+  ruling: give the plan inline once and continue as if it were approved.
 - Plan approval is go, including every launch the plan lists.
 
-Exit: the plan, carrying the audit line unless ruled out, is approved, or
-given inline when skipped, and its commits are in the tree.
+Exit: the plan, carrying the audit line unless ruled out, is approved or
+given inline, and its commits are in the tree.
 
 ## 8. Audit, after code
 
@@ -145,12 +150,14 @@ given inline when skipped, and its commits are in the tree.
 - Audit report: "want a review" against the sha the line names, done by a
   blind, fresh subagent. Never brief the round's reasoning, rejected
   alternatives, or your own findings.
-- A ruling that changes code reruns Steps 7 and 8, until a pass changes
-  no code.
-- A sequencing ruling by the user (plan skipped, coder count, audit ruled
-  out, audit deferred) holds for every rerun in the round until the user
-  changes it. A no-coder the plan chose by brief length is re-decided per plan.
+- A ruling that changes code reruns Step 7. One that changes runtime code
+  also reruns Step 8, until a pass changes none. When a pass change is so
+  trivial that it would not deserve a second review, you may suggest
+  "stop audit here?" as the last Decide question.
+- A sequencing ruling by the user (coder count, audit ruled out, audit
+  deferred) holds for every rerun in the round until the user changes it.
+  A no-coder the plan chose by brief length is re-decided per plan.
 
-Exit: an audit pass changes no code and the user accepts the report. In
+Exit: an audit pass changes no runtime code and the user accepts the report. In
 design mode, when not on the base branch, write `pr-summary.md` per
 `/gh-writeup`.
