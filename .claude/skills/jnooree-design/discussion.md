@@ -1,6 +1,6 @@
 # Issue discussion
 
-"discussion on #N". This file is the whole procedure; it borrows from
+"issue discussion". This file is the whole procedure; it borrows from
 `SKILL.md` only the steps it names. The round ends in rulings, and in
 `issue-<N>-discussion.md` on request. Author points are P1.., in the
 author's order; your suggestions are S1...
@@ -43,8 +43,9 @@ the search that found none.
 
 ## 3. Decide
 
-`SKILL.md` Step 3, without domain modeling. Define in one clause, at first
-use, each term a question depends on.
+`SKILL.md` Step 3, without domain modeling and without the self-ruling
+bullet: every P is asked. Define in one clause, at first use, each term a
+question depends on.
 
 ### 3a. Classify
 
@@ -85,8 +86,9 @@ Exit: every gap's three lines are ruled, and no S is open.
 Starts with no S open.
 
 - The re-list of `SKILL.md` Step 6, carrying every P once with its ruled
-  classes.
+  classes, and every D with its destination.
 - On request, `issue-<N>-discussion.md` per `/gh-writeup`, or a `gap` as
   `issue.md` with its three labels as the sections.
 
-Exit: every P is re-listed once with its ruled classes.
+Exit: every P is re-listed once with its ruled classes, and every D with
+its destination.
